@@ -5,8 +5,15 @@ and a description. This project asks how much the description matters. A sales a
 13 tools over [MCP](https://modelcontextprotocol.io) in four versions, from no description at all to a
 detailed one with an example, and has to solve 60 office tasks that are checked by code.
 
-**Status: there are no results yet.** The benchmark, the grader and the analysis work and are tested,
-but no model has been run. This page will report whatever comes out, including no difference.
+**Why I built it.** I work as an AI Specialist at ZKDIGIMAX, where I build an AI tool hub for the sales
+team. Its assistant reaches its tools over MCP, and I wanted a way to grade how well a setup like that
+works, starting with the tool descriptions. This repository is a separate, public version of that
+question: the company, products, prices and tasks are invented, and it contains no ZKDIGIMAX code or
+data. The results are about this benchmark, not a measurement of the hub itself.
+
+**Status: there are no results to report yet.** The benchmark, the grader and the analysis work and are
+tested, and the first model runs are in progress. This page will report whatever comes out, including
+no difference.
 
 ## Setup
 
@@ -123,4 +130,4 @@ To use the tools in an MCP client, start the server with `python -m toolgrader.s
 
 ## Licence
 
-MIT. Not affiliated with any real company.
+MIT. A personal project, not an official ZKDIGIMAX product. Tarnholt AV is not a real company.
