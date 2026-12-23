@@ -6,10 +6,10 @@ and a description. This project asks how much the description matters. A sales a
 detailed one with an example, and has to solve 60 office tasks that are checked by code.
 
 **Why I built it.** I work as an AI Specialist at ZKDIGIMAX, where I build an AI tool hub for the sales
-team. Its assistant reaches its tools over MCP, and I wanted a way to grade how well a setup like that
-works, starting with the tool descriptions. This repository is a separate, public version of that
-question: the company, products, prices and tasks are invented, and it contains no ZKDIGIMAX code or
-data. The results are about this benchmark, not a measurement of the hub itself.
+team. Its assistant answers questions from product data, and I wanted a way to grade how well an
+assistant works with tools, starting with the tool descriptions. This repository is a separate, public
+version of that question: the company, products, prices and tasks are invented, and it contains no
+ZKDIGIMAX code or data. The results are about this benchmark, not a measurement of the hub itself.
 
 **Status:** Claude Haiku 5.5 has been run on all 60 tasks. Claude Sonnet 5.6 has only been run on a
 10-task pilot, and the rewriting part has not been run.
