@@ -11,9 +11,38 @@ works, starting with the tool descriptions. This repository is a separate, publi
 question: the company, products, prices and tasks are invented, and it contains no ZKDIGIMAX code or
 data. The results are about this benchmark, not a measurement of the hub itself.
 
-**Status: there are no results to report yet.** The benchmark, the grader and the analysis work and are
-tested, and the first model runs are in progress. This page will report whatever comes out, including
-no difference.
+**Status:** Claude Haiku 5.5 has been run on all 60 tasks. Claude Sonnet 5.6 has only been run on a
+10-task pilot, and the rewriting part has not been run.
+
+## Results so far
+
+Claude Haiku 5.5, 60 tasks, 3 repeats, 180 runs per style, $0.58 in total.
+
+| Style | Success (95% interval) | Error calls per run | Calls per run | Input tokens per run |
+|---|---|---|---|---|
+| `name_only` | 96.7% (92.2 to 100) | 0.81 | 6.5 | 14,765 |
+| `one_line` | 93.9% (85.6 to 100) | 0.87 | 6.7 | 15,172 |
+| `detailed` | 100% | 0.18 | 5.7 | 16,202 |
+| `examples` | 100% | 0.19 | 5.5 | 19,027 |
+
+- **Success: no significant difference.** Detailed minus one line is +6.1 points (0.0 to 14.4, p = 0.25
+  before correction). All 17 failures are in the two short styles, but they come from only 4 of the 20
+  templates.
+- **Error calls: a clear difference.** Detailed descriptions led to 0.69 fewer error calls per run than
+  one line (0.27 to 1.27 fewer). On the six templates that need no special rule there were almost no
+  error calls in any style.
+- **Examples added nothing measurable** over the detailed text, and cost about 2,800 more input tokens
+  per run.
+- **15 of the 17 failures are one mistake.** The currency tool uses the market rate by default, but
+  prices for customers need the quote rate. The tool gives no error when the wrong rate is used. Wrong
+  price tiers were far more common, but those return an error that lists the valid tiers, and the model
+  recovered.
+
+The last point was noticed after looking at the results and rests on one rule in two templates. It
+suggests a hypothesis, not a conclusion: descriptions matter most for rules that a tool does not enforce.
+
+In the pilot (10 tasks, one run each) both models solved every task in every style. All tables are in
+[results/full/summary.md](results/full/summary.md).
 
 ## Setup
 

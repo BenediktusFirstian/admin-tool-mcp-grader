@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-12-23T11:30:27",
+  "arguments": {
+   "name": "pilot",
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+   ],
+   "styles": null,
+   "descriptions": null,
+   "split": null,
+   "tasks": 10,
+   "repeats": 1,
+   "workers": 4,
+   "max_cost": 3.0,
+   "dry_run": false
+  },
+  "versions": {
+   "anthropic": "2.25.0",
+   "mcp": "2.4.1"
+  },
+  "rewritten": null
+ }
+]

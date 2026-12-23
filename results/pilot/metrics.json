@@ -1,0 +1,2328 @@
+{
+  "styles": [
+    "name_only",
+    "one_line",
+    "detailed",
+    "examples"
+  ],
+  "styles_missing": [],
+  "tasks": 10,
+  "templates": 10,
+  "repeats": 1,
+  "completeness": {
+    "combinations_kept": 20,
+    "combinations_dropped": 0,
+    "runs_dropped": 0,
+    "combinations_without_any_run": 0
+  },
+  "runs_not_at_base_price": 0,
+  "stop_reasons": {
+    "end_turn": 80
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 7,
+    "unit": "template"
+  },
+  "cells": [
+    {
+      "model": "claude-haiku-5-5",
+      "style": "name_only",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 6.2,
+      "errors_per_run": 0.6,
+      "runs_with_error": 0.5,
+      "calls_vs_reference": 1.55,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 14418.0,
+      "output_tokens": 870.0,
+      "cost_billed": 0.0007912570000000001,
+      "cost_no_cache": 0.0018768000000000003,
+      "cost_billed_per_success": 0.0007912570000000001,
+      "cost_no_cache_per_success": 0.0018768000000000003,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "style": "one_line",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 5.5,
+      "errors_per_run": 0.3,
+      "runs_with_error": 0.3,
+      "calls_vs_reference": 1.375,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 13109.9,
+      "output_tokens": 864.1,
+      "cost_billed": 0.0007582359999999999,
+      "cost_no_cache": 0.0017430400000000002,
+      "cost_billed_per_success": 0.0007582359999999999,
+      "cost_no_cache_per_success": 0.0017430400000000002,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "style": "detailed",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 5.0,
+      "errors_per_run": 0.1,
+      "runs_with_error": 0.1,
+      "calls_vs_reference": 1.25,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 16502.5,
+      "output_tokens": 690.6,
+      "cost_billed": 0.0006973999999999999,
+      "cost_no_cache": 0.00199555,
+      "cost_billed_per_success": 0.0006973999999999999,
+      "cost_no_cache_per_success": 0.00199555,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "style": "examples",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 4.9,
+      "errors_per_run": 0.1,
+      "runs_with_error": 0.1,
+      "calls_vs_reference": 1.225,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 18600.1,
+      "output_tokens": 656.9,
+      "cost_billed": 0.000705883,
+      "cost_no_cache": 0.0021884600000000006,
+      "cost_billed_per_success": 0.000705883,
+      "cost_no_cache_per_success": 0.0021884600000000006,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "style": "name_only",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 6.2,
+      "errors_per_run": 0.1,
+      "runs_with_error": 0.1,
+      "calls_vs_reference": 1.55,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 11068.3,
+      "output_tokens": 766.5,
+      "cost_billed": 0.01296313,
+      "cost_no_cache": 0.0298016,
+      "cost_billed_per_success": 0.01296313,
+      "cost_no_cache_per_success": 0.0298016,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "style": "one_line",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 6.1,
+      "errors_per_run": 0.1,
+      "runs_with_error": 0.1,
+      "calls_vs_reference": 1.525,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 12234.1,
+      "output_tokens": 767.3,
+      "cost_billed": 0.01321107,
+      "cost_no_cache": 0.0321412,
+      "cost_billed_per_success": 0.01321107,
+      "cost_no_cache_per_success": 0.0321412,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "style": "detailed",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 5.8,
+      "errors_per_run": 0.2,
+      "runs_with_error": 0.2,
+      "calls_vs_reference": 1.45,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 15581.4,
+      "output_tokens": 738.9,
+      "cost_billed": 0.013081420000000002,
+      "cost_no_cache": 0.038551800000000004,
+      "cost_billed_per_success": 0.013081420000000002,
+      "cost_no_cache_per_success": 0.038551800000000004,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "style": "examples",
+      "runs": 10,
+      "templates": 10,
+      "success_rate": 1.0,
+      "answered_rate": 1.0,
+      "calls_per_run": 5.5,
+      "errors_per_run": 0.2,
+      "runs_with_error": 0.2,
+      "calls_vs_reference": 1.375,
+      "changed_on_read": 0.0,
+      "wrong_state_on_write": 0.0,
+      "input_tokens": 17685.6,
+      "output_tokens": 721.6,
+      "cost_billed": 0.01309768,
+      "cost_no_cache": 0.042587200000000006,
+      "cost_billed_per_success": 0.01309768,
+      "cost_no_cache_per_success": 0.042587200000000006,
+      "success_ci95": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "model": "claude-haiku-5-5",
+      "comparison": "one_line - name_only",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": -0.3,
+        "ci95": [
+          -0.7000000000000001,
+          0.0
+        ]
+      },
+      "input_tokens": {
+        "difference": -1308.1000000000004,
+        "ci95": [
+          -5408.699999999999,
+          2467.6375000000016
+        ]
+      },
+      "cost_billed": {
+        "difference": -3.302100000000005e-05,
+        "ci95": [
+          -0.00014945351249999995,
+          6.305823749999988e-05
+        ]
+      },
+      "cost_no_cache": {
+        "difference": -0.0001337599999999999,
+        "ci95": [
+          -0.0005952364999999999,
+          0.0002815637499999994
+        ]
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "comparison": "detailed - one_line",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": -0.19999999999999998,
+        "ci95": [
+          -0.5,
+          0.0
+        ]
+      },
+      "input_tokens": {
+        "difference": 3392.6000000000004,
+        "ci95": [
+          -599.5349999999981,
+          6525.1275
+        ]
+      },
+      "cost_billed": {
+        "difference": -6.083600000000009e-05,
+        "ci95": [
+          -0.0002032663249999998,
+          5.654257499999989e-05
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.00025250999999999984,
+        "ci95": [
+          -0.00020563575000000003,
+          0.0006088135000000003
+        ]
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "comparison": "examples - detailed",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "input_tokens": {
+        "difference": 2097.5999999999985,
+        "ci95": [
+          716.2524999999994,
+          3271.64
+        ]
+      },
+      "cost_billed": {
+        "difference": 8.483000000000102e-06,
+        "ci95": [
+          -6.867422499999998e-05,
+          7.545487500000008e-05
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.00019291000000000013,
+        "ci95": [
+          1.403200000000032e-05,
+          0.00034495025000000015
+        ]
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "comparison": "detailed - name_only",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": -0.5,
+        "ci95": [
+          -0.9000000000000001,
+          -0.1
+        ]
+      },
+      "input_tokens": {
+        "difference": 2084.5,
+        "ci95": [
+          -423.279999999997,
+          4258.322499999999
+        ]
+      },
+      "cost_billed": {
+        "difference": -9.385700000000014e-05,
+        "ci95": [
+          -0.00020704692500000008,
+          1.4054349999999873e-05
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.00011874999999999993,
+        "ci95": [
+          -0.00018312099999999982,
+          0.0003799112500000002
+        ]
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "comparison": "one_line - name_only",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "input_tokens": {
+        "difference": 1165.800000000001,
+        "ci95": [
+          -367.815000000001,
+          2988.7774999999997
+        ]
+      },
+      "cost_billed": {
+        "difference": 0.0002479400000000003,
+        "ci95": [
+          -0.00026981999999999874,
+          0.0008164557499999964
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.0023395999999999938,
+        "ci95": [
+          -0.0007858849999999964,
+          0.006006009999999997
+        ]
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "comparison": "detailed - one_line",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": 0.1,
+        "ci95": [
+          0.0,
+          0.30000000000000004
+        ]
+      },
+      "input_tokens": {
+        "difference": 3347.2999999999993,
+        "ci95": [
+          1206.2575000000002,
+          5728.5999999999985
+        ]
+      },
+      "cost_billed": {
+        "difference": -0.00012965000000000025,
+        "ci95": [
+          -0.002087495999999999,
+          0.001954756999999998
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.006410600000000002,
+        "ci95": [
+          0.0016571750000000044,
+          0.011534604999999986
+        ]
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "comparison": "examples - detailed",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "input_tokens": {
+        "difference": 2104.199999999999,
+        "ci95": [
+          423.6925000000007,
+          3162.100000000002
+        ]
+      },
+      "cost_billed": {
+        "difference": 1.626000000000058e-05,
+        "ci95": [
+          -0.0005976980000000014,
+          0.00045881524999999873
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.004035400000000008,
+        "ci95": [
+          0.0004877950000000034,
+          0.006253890000000002
+        ]
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "comparison": "detailed - name_only",
+      "pairs": 10,
+      "templates": 10,
+      "success_rate": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "errors_per_run": {
+        "difference": 0.1,
+        "ci95": [
+          0.0,
+          0.30000000000000004
+        ]
+      },
+      "input_tokens": {
+        "difference": 4513.1,
+        "ci95": [
+          3342.5949999999984,
+          5908.222499999999
+        ]
+      },
+      "cost_billed": {
+        "difference": 0.00011829000000000006,
+        "ci95": [
+          -0.0014035799999999998,
+          0.0017573830000000045
+        ]
+      },
+      "cost_no_cache": {
+        "difference": 0.008750199999999996,
+        "ci95": [
+          0.006040200000000006,
+          0.011833200000000002
+        ]
+      }
+    }
+  ],
+  "subgroups": {
+    "tasks that need a fact": {
+      "cells": [
+        {
+          "model": "claude-haiku-5-5",
+          "style": "name_only",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 7.428571428571429,
+          "errors_per_run": 0.8571428571428571,
+          "runs_with_error": 0.7142857142857143,
+          "calls_vs_reference": 1.6774193548387097,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 17727.428571428572,
+          "output_tokens": 1089.142857142857,
+          "cost_billed": 0.0009813957142857143,
+          "cost_no_cache": 0.002317314285714286,
+          "cost_billed_per_success": 0.0009813957142857143,
+          "cost_no_cache_per_success": 0.002317314285714286,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "one_line",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.571428571428571,
+          "errors_per_run": 0.42857142857142855,
+          "runs_with_error": 0.42857142857142855,
+          "calls_vs_reference": 1.4838709677419355,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 15735.285714285714,
+          "output_tokens": 1087.2857142857142,
+          "cost_billed": 0.0009426321428571427,
+          "cost_no_cache": 0.0021171714285714285,
+          "cost_billed_per_success": 0.0009426321428571427,
+          "cost_no_cache_per_success": 0.0021171714285714285,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "detailed",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.857142857142857,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.3225806451612903,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 19076.571428571428,
+          "output_tokens": 847.2857142857143,
+          "cost_billed": 0.0008465707142857143,
+          "cost_no_cache": 0.0023313,
+          "cost_billed_per_success": 0.0008465707142857143,
+          "cost_no_cache_per_success": 0.0023313,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "examples",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.714285714285714,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.2903225806451613,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 21067.714285714286,
+          "output_tokens": 806.0,
+          "cost_billed": 0.0008519978571428571,
+          "cost_no_cache": 0.002509771428571429,
+          "cost_billed_per_success": 0.0008519978571428571,
+          "cost_no_cache_per_success": 0.002509771428571429,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "name_only",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 7.428571428571429,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.6774193548387097,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 13043.142857142857,
+          "output_tokens": 916.1428571428571,
+          "cost_billed": 0.015052399999999999,
+          "cost_no_cache": 0.035247714285714285,
+          "cost_billed_per_success": 0.015052399999999999,
+          "cost_no_cache_per_success": 0.035247714285714285,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "one_line",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 7.428571428571429,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.6774193548387097,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 14497.0,
+          "output_tokens": 916.4285714285714,
+          "cost_billed": 0.015373785714285715,
+          "cost_no_cache": 0.038158285714285714,
+          "cost_billed_per_success": 0.015373785714285715,
+          "cost_no_cache_per_success": 0.038158285714285714,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "detailed",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.857142857142857,
+          "errors_per_run": 0.2857142857142857,
+          "runs_with_error": 0.2857142857142857,
+          "calls_vs_reference": 1.5483870967741935,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 17741.14285714286,
+          "output_tokens": 887.0,
+          "cost_billed": 0.0147084,
+          "cost_no_cache": 0.04435228571428572,
+          "cost_billed_per_success": 0.0147084,
+          "cost_no_cache_per_success": 0.04435228571428572,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "examples",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.571428571428571,
+          "errors_per_run": 0.2857142857142857,
+          "runs_with_error": 0.2857142857142857,
+          "calls_vs_reference": 1.4838709677419355,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 19772.571428571428,
+          "output_tokens": 864.5714285714286,
+          "cost_billed": 0.014451314285714284,
+          "cost_no_cache": 0.048190857142857146,
+          "cost_billed_per_success": 0.014451314285714284,
+          "cost_no_cache_per_success": 0.048190857142857146,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "differences": [
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "one_line - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -0.42857142857142855,
+            "ci95": [
+              -1.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - one_line",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -0.2857142857142857,
+            "ci95": [
+              -0.5714285714285714,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "examples - detailed",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -0.7142857142857142,
+            "ci95": [
+              -1.2857142857142858,
+              -0.2857142857142857
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "one_line - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - one_line",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.14285714285714285,
+            "ci95": [
+              0.0,
+              0.42857142857142855
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "examples - detailed",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.14285714285714285,
+            "ci95": [
+              0.0,
+              0.42857142857142855
+            ]
+          }
+        }
+      ]
+    },
+    "tasks that need no fact": {
+      "cells": [
+        {
+          "model": "claude-haiku-5-5",
+          "style": "name_only",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.3333333333333335,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.1111111111111112,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 6696.0,
+          "output_tokens": 358.6666666666667,
+          "cost_billed": 0.0003476,
+          "cost_no_cache": 0.0008489333333333333,
+          "cost_billed_per_success": 0.0003476,
+          "cost_no_cache_per_success": 0.0008489333333333333,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "one_line",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.0,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 6984.0,
+          "output_tokens": 343.3333333333333,
+          "cost_billed": 0.00032797833333333336,
+          "cost_no_cache": 0.0008700666666666667,
+          "cost_billed_per_success": 0.00032797833333333336,
+          "cost_no_cache_per_success": 0.0008700666666666667,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "detailed",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.0,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 10496.333333333334,
+          "output_tokens": 325.0,
+          "cost_billed": 0.00034933500000000004,
+          "cost_no_cache": 0.0012121333333333334,
+          "cost_billed_per_success": 0.00034933500000000004,
+          "cost_no_cache_per_success": 0.0012121333333333334,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "examples",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.0,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 12842.333333333334,
+          "output_tokens": 309.0,
+          "cost_billed": 0.00036494833333333335,
+          "cost_no_cache": 0.0014387333333333336,
+          "cost_billed_per_success": 0.00036494833333333335,
+          "cost_no_cache_per_success": 0.0014387333333333336,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "name_only",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.3333333333333335,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.1111111111111112,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 6460.333333333333,
+          "output_tokens": 417.3333333333333,
+          "cost_billed": 0.008088166666666665,
+          "cost_no_cache": 0.017094,
+          "cost_billed_per_success": 0.008088166666666665,
+          "cost_no_cache_per_success": 0.017094,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "one_line",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.0,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 6954.0,
+          "output_tokens": 419.3333333333333,
+          "cost_billed": 0.008164733333333334,
+          "cost_no_cache": 0.018101333333333334,
+          "cost_billed_per_success": 0.008164733333333334,
+          "cost_no_cache_per_success": 0.018101333333333334,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "detailed",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.3333333333333335,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.1111111111111112,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 10542.0,
+          "output_tokens": 393.3333333333333,
+          "cost_billed": 0.009285133333333332,
+          "cost_no_cache": 0.025017333333333336,
+          "cost_billed_per_success": 0.009285133333333332,
+          "cost_no_cache_per_success": 0.025017333333333336,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "examples",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 3.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.0,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 12816.0,
+          "output_tokens": 388.0,
+          "cost_billed": 0.0099392,
+          "cost_no_cache": 0.029512,
+          "cost_billed_per_success": 0.0099392,
+          "cost_no_cache_per_success": 0.029512,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "differences": [
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "one_line - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - one_line",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "examples - detailed",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "one_line - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - one_line",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "examples - detailed",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    "read tasks": {
+      "cells": [
+        {
+          "model": "claude-haiku-5-5",
+          "style": "name_only",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.571428571428571,
+          "errors_per_run": 0.42857142857142855,
+          "runs_with_error": 0.42857142857142855,
+          "calls_vs_reference": 1.3,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 12971.714285714286,
+          "output_tokens": 757.7142857142857,
+          "cost_billed": 0.0007123314285714285,
+          "cost_no_cache": 0.0016760285714285713,
+          "cost_billed_per_success": 0.0007123314285714285,
+          "cost_no_cache_per_success": 0.0016760285714285713,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "one_line",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.428571428571429,
+          "errors_per_run": 0.42857142857142855,
+          "runs_with_error": 0.42857142857142855,
+          "calls_vs_reference": 1.2666666666666666,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 13567.57142857143,
+          "output_tokens": 811.8571428571429,
+          "cost_billed": 0.0007386492857142856,
+          "cost_no_cache": 0.0017626857142857143,
+          "cost_billed_per_success": 0.0007386492857142856,
+          "cost_no_cache_per_success": 0.0017626857142857143,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "detailed",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 4.714285714285714,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.1,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 15524.42857142857,
+          "output_tokens": 616.1428571428571,
+          "cost_billed": 0.0006553457142857143,
+          "cost_no_cache": 0.0018605142857142855,
+          "cost_billed_per_success": 0.0006553457142857143,
+          "cost_no_cache_per_success": 0.0018605142857142855,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "examples",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 4.714285714285714,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.1,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 17864.714285714286,
+          "output_tokens": 607.5714285714286,
+          "cost_billed": 0.0006843435714285715,
+          "cost_no_cache": 0.002090257142857143,
+          "cost_billed_per_success": 0.0006843435714285715,
+          "cost_no_cache_per_success": 0.002090257142857143,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "name_only",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.285714285714286,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.4666666666666666,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 11085.57142857143,
+          "output_tokens": 718.1428571428571,
+          "cost_billed": 0.012732185714285716,
+          "cost_no_cache": 0.02935257142857143,
+          "cost_billed_per_success": 0.012732185714285716,
+          "cost_no_cache_per_success": 0.02935257142857143,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "one_line",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.142857142857143,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.4333333333333333,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 11869.714285714286,
+          "output_tokens": 722.7142857142857,
+          "cost_billed": 0.013023085714285716,
+          "cost_no_cache": 0.030966571428571427,
+          "cost_billed_per_success": 0.013023085714285716,
+          "cost_no_cache_per_success": 0.030966571428571427,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "detailed",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.428571428571429,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.2666666666666666,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 15440.285714285714,
+          "output_tokens": 651.8571428571429,
+          "cost_billed": 0.012289828571428574,
+          "cost_no_cache": 0.03739914285714286,
+          "cost_billed_per_success": 0.012289828571428574,
+          "cost_no_cache_per_success": 0.03739914285714286,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "examples",
+          "runs": 7,
+          "templates": 7,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.0,
+          "errors_per_run": 0.14285714285714285,
+          "runs_with_error": 0.14285714285714285,
+          "calls_vs_reference": 1.1666666666666667,
+          "changed_on_read": 0.0,
+          "wrong_state_on_write": null,
+          "input_tokens": 17123.0,
+          "output_tokens": 629.5714285714286,
+          "cost_billed": 0.012222157142857142,
+          "cost_no_cache": 0.040541714285714285,
+          "cost_billed_per_success": 0.012222157142857142,
+          "cost_no_cache_per_success": 0.040541714285714285,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "differences": [
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "one_line - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - one_line",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -0.2857142857142857,
+            "ci95": [
+              -0.5714285714285714,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "examples - detailed",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -0.2857142857142857,
+            "ci95": [
+              -0.5714285714285714,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "one_line - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - one_line",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "examples - detailed",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - name_only",
+          "pairs": 7,
+          "templates": 7,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    "write tasks": {
+      "cells": [
+        {
+          "model": "claude-haiku-5-5",
+          "style": "name_only",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 7.666666666666667,
+          "errors_per_run": 1.0,
+          "runs_with_error": 0.6666666666666666,
+          "calls_vs_reference": 2.3,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 17792.666666666668,
+          "output_tokens": 1132.0,
+          "cost_billed": 0.0009754166666666666,
+          "cost_no_cache": 0.0023452666666666667,
+          "cost_billed_per_success": 0.0009754166666666666,
+          "cost_no_cache_per_success": 0.0023452666666666667,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "one_line",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.666666666666667,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.7,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 12042.0,
+          "output_tokens": 986.0,
+          "cost_billed": 0.0008039383333333334,
+          "cost_no_cache": 0.0016972,
+          "cost_billed_per_success": 0.0008039383333333334,
+          "cost_no_cache_per_success": 0.0016972,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "detailed",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.666666666666667,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.7,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 18784.666666666668,
+          "output_tokens": 864.3333333333334,
+          "cost_billed": 0.0007955266666666667,
+          "cost_no_cache": 0.0023106333333333335,
+          "cost_billed_per_success": 0.0007955266666666667,
+          "cost_no_cache_per_success": 0.0023106333333333335,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "style": "examples",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 5.333333333333333,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.6,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 20316.0,
+          "output_tokens": 772.0,
+          "cost_billed": 0.0007561416666666667,
+          "cost_no_cache": 0.0024176000000000002,
+          "cost_billed_per_success": 0.0007561416666666667,
+          "cost_no_cache_per_success": 0.0024176000000000002,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "name_only",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.8,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 11028.0,
+          "output_tokens": 879.3333333333334,
+          "cost_billed": 0.013502,
+          "cost_no_cache": 0.03084933333333333,
+          "cost_billed_per_success": 0.013502,
+          "cost_no_cache_per_success": 0.03084933333333333,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "one_line",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.0,
+          "errors_per_run": 0.0,
+          "runs_with_error": 0.0,
+          "calls_vs_reference": 1.8,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 13084.333333333334,
+          "output_tokens": 871.3333333333334,
+          "cost_billed": 0.013649699999999999,
+          "cost_no_cache": 0.034882,
+          "cost_billed_per_success": 0.013649699999999999,
+          "cost_no_cache_per_success": 0.034882,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "detailed",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.666666666666667,
+          "errors_per_run": 0.3333333333333333,
+          "runs_with_error": 0.3333333333333333,
+          "calls_vs_reference": 2.0,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 15910.666666666666,
+          "output_tokens": 942.0,
+          "cost_billed": 0.014928466666666668,
+          "cost_no_cache": 0.04124133333333333,
+          "cost_billed_per_success": 0.014928466666666668,
+          "cost_no_cache_per_success": 0.04124133333333333,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "style": "examples",
+          "runs": 3,
+          "templates": 3,
+          "success_rate": 1.0,
+          "answered_rate": 1.0,
+          "calls_per_run": 6.666666666666667,
+          "errors_per_run": 0.3333333333333333,
+          "runs_with_error": 0.3333333333333333,
+          "calls_vs_reference": 2.0,
+          "changed_on_read": null,
+          "wrong_state_on_write": 0.0,
+          "input_tokens": 18998.333333333332,
+          "output_tokens": 936.3333333333334,
+          "cost_billed": 0.015140566666666667,
+          "cost_no_cache": 0.04735999999999999,
+          "cost_billed_per_success": 0.015140566666666667,
+          "cost_no_cache_per_success": 0.04735999999999999,
+          "success_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "differences": [
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "one_line - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -1.0,
+            "ci95": [
+              -2.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - one_line",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "examples - detailed",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "comparison": "detailed - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": -1.0,
+            "ci95": [
+              -2.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "one_line - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - one_line",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "examples - detailed",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "comparison": "detailed - name_only",
+          "pairs": 3,
+          "templates": 3,
+          "success_rate": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "errors_per_run": {
+            "difference": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "per_template": [
+    {
+      "model": "claude-haiku-5-5",
+      "template": "accessory_list",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "add_displays",
+      "split": "dev",
+      "kind": "write",
+      "facts": [
+        "lines_replace",
+        "mount_fit"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "can_promise",
+      "split": "dev",
+      "kind": "read",
+      "facts": [
+        "free_stock",
+        "stock_label"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "change_items",
+      "split": "held_out",
+      "kind": "write",
+      "facts": [
+        "lines_replace"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "compare_products",
+      "split": "dev",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "displays_for_mount",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [
+        "mount_fit"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "email_price",
+      "split": "dev",
+      "kind": "read",
+      "facts": [
+        "price_tier",
+        "quantity_break",
+        "quote_rate"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "revise_quote",
+      "split": "held_out",
+      "kind": "write",
+      "facts": [
+        "delivery_options",
+        "sent_is_final"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "shipping_weight",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "template": "spare_cabinets",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [
+        "price_per_m2",
+        "price_tier",
+        "quantity_break",
+        "quote_rate"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "accessory_list",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "add_displays",
+      "split": "dev",
+      "kind": "write",
+      "facts": [
+        "lines_replace",
+        "mount_fit"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "can_promise",
+      "split": "dev",
+      "kind": "read",
+      "facts": [
+        "free_stock",
+        "stock_label"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "change_items",
+      "split": "held_out",
+      "kind": "write",
+      "facts": [
+        "lines_replace"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "compare_products",
+      "split": "dev",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "displays_for_mount",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [
+        "mount_fit"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "email_price",
+      "split": "dev",
+      "kind": "read",
+      "facts": [
+        "price_tier",
+        "quantity_break",
+        "quote_rate"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "revise_quote",
+      "split": "held_out",
+      "kind": "write",
+      "facts": [
+        "delivery_options",
+        "sent_is_final"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "shipping_weight",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "template": "spare_cabinets",
+      "split": "held_out",
+      "kind": "read",
+      "facts": [
+        "price_per_m2",
+        "price_tier",
+        "quantity_break",
+        "quote_rate"
+      ],
+      "runs_per_style": 1,
+      "success_rate": {
+        "name_only": 1.0,
+        "one_line": 1.0,
+        "detailed": 1.0,
+        "examples": 1.0
+      }
+    }
+  ],
+  "rewritten": null
+}
